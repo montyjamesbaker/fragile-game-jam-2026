@@ -1,0 +1,51 @@
+Initial idea:
+Brace for Landing
+sky islands
+play as scouting rover
+heavily damaged in storm prior to game start
+suspension badly damaged, limited fall height survivable
+goal: return to the ground for repair
+traverse downwards, making sure to not fall too far too fast
+collect upgrades from broken machines to slow your fall, "faulty parachute", "badly scaled propellors", etc
+
+ToDo:
+Gameplay (DONE)
+Fall Damage / Fragile Mechanic (DONE)
+Upgrades / Progression (DONE)
+Level Design (DONE)
+Win Condition 
+
+Log
+
+23/05/26
+logged working hours:
+11:00 - 14:30 character controller
+14:30 - 16:30 character controller
+25/05/26
+11:00 - 12:20
+finished basic character controller
+12:20 - 13:50
+'animated' player based on player state
+14:50 - 17:50
+improving movement from manually setting velocity to physics
+incomplete "self righting" behaviour partially added. ran out of allocated time to add it
+
+18:00 - 19:00
+adding item framework
+19:00 - 20:30
+reworking input system
+20:30 - 21:00
+adding an item
+21:00 - 22:00
+finishing up the demo level
+22:00 - 23:00
+recording clips, converting to gifs for featuring on GitHub page
+
+General Notes:
+
+Character Controller
+Checked out different kinds of character controllers
+Decided to go simple for times sake, using 2D rigidbody combined with new input system
+Forgot to lock the rigidbody rotation, but watching the little guy I drew spin around like a wheel I have decided that its both funny and satisfying enough to remain
+
+Over the course of this gamejam, I have gradually realised that I
